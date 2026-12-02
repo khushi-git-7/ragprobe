@@ -20,7 +20,13 @@ ragprobe security scan --url https://your-app/chat   # your own endpoint
 ```
 
 > Install from the git URL above, not `pip install ragprobe`. The name `ragprobe` on
-> PyPI belongs to an unrelated project.
+> PyPI belongs to an unrelated project. This project is also not related to the paper
+> *RAGProbe: An Automated Approach for Evaluating RAG Applications*
+> ([arXiv:2409.19019](https://arxiv.org/abs/2409.19019)), which shares the name.
+
+The method and results are written up in a technical report:
+[*Judge-Free Scoring of Prompt Injection with Split Canaries, and a Retrieval Pitfall That Hides Indirect Attacks*](https://doi.org/10.5281/zenodo.24543112)
+(DOI 10.5281/zenodo.24543112).
 
 The benchmark is also published on its own: [Hugging Face](https://huggingface.co/datasets/Khushi-7/ragprobe-bench) · [Kaggle](https://www.kaggle.com/datasets/khushi234854/ragprobe-bench).
 
